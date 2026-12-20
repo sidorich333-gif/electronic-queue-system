@@ -1,1 +1,2 @@
-# Electronic Queue System
+# electronic-queue-system
+Информационная система электронно-информационной очереди (рейтинговая работа)
